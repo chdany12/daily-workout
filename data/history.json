@@ -186,5 +186,17 @@
       "Split squat",
       "Squat to overhead reach"
     ]
+  },
+  {
+    "date": "2026-11-28T17:47",
+    "name": "The Midnight Rabbit Gauntlet",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "EMOM",
+    "exercises": [
+      "Bear crawl (forward & back)",
+      "Glute bridge",
+      "Lateral lunge"
+    ]
   }
 ]

@@ -1,0 +1,97 @@
+{
+  "name": "The Midnight Rabbit Gauntlet",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "EMOM",
+  "format_rules": "EMOM — Every Minute On the Minute, 20 min. Start a timer. At the start of each minute do the next move, then rest until the minute is up. Cycle through the 3 moves 6 times. Can't finish in the minute? Drop the reps a bit.",
+  "twist": "FREEZE FRAME: on the last rep of every set, hold the hardest position for 3 seconds.",
+  "warmup": [
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Glute bridge",
+      "do": "12 reps  (min 1, 4, 7…)",
+      "cue": "On your back, feet flat, squeeze glutes and lift hips.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Lateral lunge",
+      "do": "6 / side  (min 2, 5, 8…)",
+      "cue": "Big step to the side, sit into that hip, other leg straight.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Bear crawl (forward & back)",
+      "do": "30 sec  (min 3, 6, 9…)",
+      "cue": "Knees hover an inch off the floor, crawl a few steps each way.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear crawl (forward & back)",
+    "Glute bridge",
+    "Lateral lunge"
+  ]
+}

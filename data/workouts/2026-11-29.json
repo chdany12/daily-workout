@@ -1,0 +1,111 @@
+{
+  "name": "The Ninja Cobra Protocol",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Death By",
+  "format_rules": "DEATH BY… — Minute 1: 1 rep. Minute 2: 2 reps. Minute 3: 3 reps… Alternate the two moves each minute. Rest whatever's left of each minute. When you can't finish inside the minute, you're out — write down the minute. Cap 14 min. Then do the finisher.",
+  "twist": "FREEZE FRAME: on the last rep of every set, hold the hardest position for 3 seconds.",
+  "warmup": [
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Squat thrust",
+      "do": "minute # = reps",
+      "cue": "Hands down, step or hop feet back to plank and back in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Inchworm",
+      "do": "minute # = reps",
+      "cue": "Fold down, walk hands out to plank, walk back, stand.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Minute you reached",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Then finisher",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Plank shoulder taps",
+      "do": "20 reps ×3 sets",
+      "cue": "High plank, tap opposite shoulder, keep hips still.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Lying spinal twist",
+      "do": "30 sec / side",
+      "cue": "On your back, drop both knees to one side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Inchworm",
+    "Plank shoulder taps",
+    "Squat thrust"
+  ]
+}

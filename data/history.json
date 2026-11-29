@@ -198,5 +198,17 @@
       "Glute bridge",
       "Lateral lunge"
     ]
+  },
+  {
+    "date": "2026-11-29T18:15",
+    "name": "The Ninja Cobra Protocol",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Death By",
+    "exercises": [
+      "Inchworm",
+      "Plank shoulder taps",
+      "Squat thrust"
+    ]
   }
 ]

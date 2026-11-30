@@ -1,0 +1,120 @@
+{
+  "name": "The Spicy Raccoon Quest",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Chipper",
+  "format_rules": "CHIPPER — one big list, done ONCE from top to bottom. 'Chip away' at each number (break it into mini-sets however you like), then move on. Cap 20 min.",
+  "twist": "FINISHER: 60-second plank at the end. Every time you drop, 5 squats, then back in.",
+  "warmup": [
+    {
+      "move": "Slow air squats",
+      "do": "8 reps",
+      "cue": "Half-speed squats, sit deep.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Hollow hold",
+      "do": "45 sec",
+      "cue": "On your back, arms and legs hovering, low back glued to floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bent-knee chair dip",
+      "do": "25 reps",
+      "cue": "Same as chair dip with feet close and knees bent. Easier.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Butt kicks",
+      "do": "75 sec",
+      "cue": "Jog in place, heels to glutes.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Squat pulses",
+      "do": "75 sec",
+      "cue": "Stay low in a squat, pulse up and down a few inches.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Mountain climbers",
+      "do": "75 sec",
+      "cue": "High plank, drive knees to chest fast.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bent-knee chair dip",
+    "Butt kicks",
+    "Hollow hold",
+    "Mountain climbers",
+    "Squat pulses"
+  ]
+}

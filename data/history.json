@@ -239,5 +239,17 @@
       "Sit-up",
       "Squat to overhead reach"
     ]
+  },
+  {
+    "date": "2026-12-02T08:51",
+    "name": "The Spicy Honey Badger Experiment",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Pyramid",
+    "exercises": [
+      "Curtsy lunge",
+      "Seated knee tucks (chair edge)",
+      "Squat thrust"
+    ]
   }
 ]

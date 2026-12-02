@@ -224,5 +224,20 @@
       "Mountain climbers",
       "Squat pulses"
     ]
+  },
+  {
+    "date": "2026-12-02T07:14",
+    "name": "The Legendary Dragon Experiment",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Supersets",
+    "exercises": [
+      "Bicycle crunch",
+      "Jumping jacks",
+      "No-jump burpee",
+      "Plank jacks",
+      "Sit-up",
+      "Squat to overhead reach"
+    ]
   }
 ]

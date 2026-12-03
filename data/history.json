@@ -251,5 +251,23 @@
       "Seated knee tucks (chair edge)",
       "Squat thrust"
     ]
+  },
+  {
+    "date": "2026-12-03T12:00",
+    "name": "The Rogue Dragon Ritual",
+    "focus": "core",
+    "minutes": 25,
+    "format": "AMRAP",
+    "exercises": [
+      "Bear hold",
+      "Fast feet",
+      "Heel taps",
+      "Hollow hold",
+      "Plank",
+      "Reverse crunch",
+      "Russian twist",
+      "Side plank hip dips",
+      "Step jacks (quiet)"
+    ]
   }
 ]

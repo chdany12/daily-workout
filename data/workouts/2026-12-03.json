@@ -1,0 +1,173 @@
+{
+  "name": "The Rogue Dragon Ritual",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "AMRAP",
+  "format_rules": "AMRAP — As Many Rounds As Possible. Set a 9-min timer and loop through the list nonstop, resting only when you need to. Count your rounds. Rest 1 min between AMRAPs.",
+  "twist": "SILENT MODE: no music. Do the whole thing as quietly as possible like a ninja.",
+  "warmup": [
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "AMRAP 1 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Russian twist",
+      "do": "16 reps",
+      "cue": "Lean back, feet up if you can, rotate side to side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Reverse crunch",
+      "do": "10 reps",
+      "cue": "Curl knees toward chest and lift hips off the floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Plank",
+      "do": "24 sec",
+      "cue": "Forearms down, body straight, squeeze glutes.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Bear hold",
+      "do": "24 sec",
+      "cue": "On all fours, hover knees 1 inch off the floor. Don't move.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Side plank hip dips",
+      "do": "8 / side",
+      "cue": "From side plank, dip hip toward floor and lift back up.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "AMRAP 2 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Step jacks (quiet)",
+      "do": "32 sec",
+      "cue": "Step one foot out while arms go up. Alternate. No jumping.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Heel taps",
+      "do": "16 reps",
+      "cue": "Lying, shoulders lifted, reach side to side to tap your heels.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hollow hold",
+      "do": "16 sec",
+      "cue": "On your back, arms and legs hovering, low back glued to floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Fast feet",
+      "do": "16 sec",
+      "cue": "Quick tiny steps on the balls of your feet.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear hold",
+    "Fast feet",
+    "Heel taps",
+    "Hollow hold",
+    "Plank",
+    "Reverse crunch",
+    "Russian twist",
+    "Side plank hip dips",
+    "Step jacks (quiet)"
+  ]
+}

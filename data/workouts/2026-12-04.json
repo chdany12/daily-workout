@@ -1,0 +1,111 @@
+{
+  "name": "The Cosmic Couch Gremlin Quest",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Death By",
+  "format_rules": "DEATH BY… — Minute 1: 1 rep. Minute 2: 2 reps. Minute 3: 3 reps… Alternate the two moves each minute. Rest whatever's left of each minute. When you can't finish inside the minute, you're out — write down the minute. Cap 14 min. Then do the finisher.",
+  "twist": "FREEZE FRAME: on the last rep of every set, hold the hardest position for 3 seconds.",
+  "warmup": [
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Slow air squats",
+      "do": "8 reps",
+      "cue": "Half-speed squats, sit deep.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "No-jump burpee",
+      "do": "minute # = reps",
+      "cue": "Step back to plank, step in, stand and reach. Quiet version.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Plank up-downs",
+      "do": "minute # = reps",
+      "cue": "Forearm plank to high plank and back, one arm at a time.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Minute you reached",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Then finisher",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Speed skaters (step)",
+      "do": "30 sec ×3 sets",
+      "cue": "Big side steps, swing arms like a speed skater.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Lying spinal twist",
+      "do": "30 sec / side",
+      "cue": "On your back, drop both knees to one side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "No-jump burpee",
+    "Plank up-downs",
+    "Speed skaters (step)"
+  ]
+}

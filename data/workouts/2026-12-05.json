@@ -1,0 +1,104 @@
+{
+  "name": "The Cosmic Dragon Gauntlet",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Ladder",
+  "format_rules": "LADDER DOWN — Do the top number of every move, then 1 less of each, all the way down to 1. For time, cap 20 min. Write your finish time.",
+  "twist": "NO TWIST TODAY. Just vibes.",
+  "warmup": [
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Slow air squats",
+      "do": "8 reps",
+      "cue": "Half-speed squats, sit deep.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Plank shoulder taps",
+      "do": "10 → 9 → … → 1",
+      "cue": "High plank, tap opposite shoulder, keep hips still.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bird dog",
+      "do": "10 → 9 → … → 1 / side",
+      "cue": "On all fours, reach opposite arm and leg, hold 1 s.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Squat to overhead reach",
+      "do": "10 → 9 → … → 1",
+      "cue": "Squat down, stand up fast and reach for the ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bird dog",
+    "Plank shoulder taps",
+    "Squat to overhead reach"
+  ]
+}

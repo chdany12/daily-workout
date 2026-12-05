@@ -281,5 +281,17 @@
       "Plank up-downs",
       "Speed skaters (step)"
     ]
+  },
+  {
+    "date": "2026-12-05T18:23",
+    "name": "The Cosmic Dragon Gauntlet",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Ladder",
+    "exercises": [
+      "Bird dog",
+      "Plank shoulder taps",
+      "Squat to overhead reach"
+    ]
   }
 ]

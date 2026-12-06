@@ -1,0 +1,97 @@
+{
+  "name": "The Legendary Rabbit Rumble",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Pyramid",
+  "format_rules": "PYRAMID — 7 rounds. Each round, do every move for that round's number (climb up, then back down). Rest ~30 s between rounds. Cap 20 min — stop wherever you are.",
+  "twist": "MIRROR DAY: if a move is per side, start with your weaker side.",
+  "warmup": [
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Tempo squat (5 s down)",
+      "do": "2-4-6-8-6-4-2",
+      "cue": "Take a full 5 seconds to lower. Stand up normal speed.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Single-leg calf raise",
+      "do": "3-6-9-12-9-6-3 / side",
+      "cue": "One foot, full range, slow down.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Inchworm",
+      "do": "2-4-6-8-6-4-2",
+      "cue": "Fold down, walk hands out to plank, walk back, stand.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Inchworm",
+    "Single-leg calf raise",
+    "Tempo squat (5 s down)"
+  ]
+}

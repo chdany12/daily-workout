@@ -293,5 +293,17 @@
       "Plank shoulder taps",
       "Squat to overhead reach"
     ]
+  },
+  {
+    "date": "2026-12-06T18:13",
+    "name": "The Legendary Rabbit Rumble",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Pyramid",
+    "exercises": [
+      "Inchworm",
+      "Single-leg calf raise",
+      "Tempo squat (5 s down)"
+    ]
   }
 ]

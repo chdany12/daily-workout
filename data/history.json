@@ -305,5 +305,20 @@
       "Single-leg calf raise",
       "Tempo squat (5 s down)"
     ]
+  },
+  {
+    "date": "2026-12-07T23:15",
+    "name": "The Tiny Armadillo Gauntlet",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Supersets",
+    "exercises": [
+      "Bicycle crunch",
+      "Jumping jacks",
+      "Mountain climbers",
+      "Side plank",
+      "Sit-up",
+      "Squat thrust"
+    ]
   }
 ]

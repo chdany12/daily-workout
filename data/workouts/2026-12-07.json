@@ -1,0 +1,142 @@
+{
+  "name": "The Tiny Armadillo Gauntlet",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Supersets",
+  "format_rules": "SUPERSETS — do the two moves in a pair back-to-back with no rest, then rest 45 s. Repeat 3 rounds, then move to the next pair.",
+  "twist": "CLOCK DIGIT: look at the clock. The last digit of the minute = bonus reps added to your FIRST move every round.",
+  "warmup": [
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Superset A — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Squat thrust",
+      "do": "A1: 10 reps",
+      "cue": "Hands down, step or hop feet back to plank and back in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Mountain climbers",
+      "do": "A2: 30 sec",
+      "cue": "High plank, drive knees to chest fast.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Superset B — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Jumping jacks",
+      "do": "B1: 40 sec",
+      "cue": "Classic. Stay light on your toes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Sit-up",
+      "do": "B2: 15 reps",
+      "cue": "Feet flat (tuck them under the couch if needed).",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Superset C — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Side plank",
+      "do": "C1: 20 sec / side",
+      "cue": "On forearm, hips stacked and lifted.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bicycle crunch",
+      "do": "C2: 20 reps",
+      "cue": "Elbow to opposite knee, slow and controlled.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bicycle crunch",
+    "Jumping jacks",
+    "Mountain climbers",
+    "Side plank",
+    "Sit-up",
+    "Squat thrust"
+  ]
+}

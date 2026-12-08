@@ -320,5 +320,20 @@
       "Sit-up",
       "Squat thrust"
     ]
+  },
+  {
+    "date": "2026-12-08T21:33",
+    "name": "The Ninja Honey Badger Quest",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Circuit",
+    "exercises": [
+      "Crab walk",
+      "Jump squat",
+      "Shadow boxing",
+      "Squat thrust",
+      "Sumo squat",
+      "Superman hold"
+    ]
   }
 ]

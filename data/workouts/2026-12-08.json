@@ -1,0 +1,121 @@
+{
+  "name": "The Ninja Honey Badger Quest",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Circuit",
+  "format_rules": "CIRCUIT — 6 stations. Work 40 s, rest 20 s, move to the next. Do 3 rounds total. Every station is 1 minute, so a timer app on repeat makes this easy.",
+  "twist": "FREEZE FRAME: on the last rep of every set, hold the hardest position for 3 seconds.",
+  "warmup": [
+    {
+      "move": "Wrist rolls",
+      "do": "20 sec",
+      "cue": "Interlace fingers, roll wrists in circles.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Superman hold",
+      "do": "40 s work / 20 s rest",
+      "cue": "Face down, lift arms and legs off the floor and hold.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Jump squat",
+      "do": "40 s work / 20 s rest",
+      "cue": "Squat then explode up. Land soft.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Sumo squat",
+      "do": "40 s work / 20 s rest",
+      "cue": "Wide stance, toes out, knees track over toes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Crab walk",
+      "do": "40 s work / 20 s rest",
+      "cue": "Hands behind, hips up, walk forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Squat thrust",
+      "do": "40 s work / 20 s rest",
+      "cue": "Hands down, step or hop feet back to plank and back in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Shadow boxing",
+      "do": "40 s work / 20 s rest",
+      "cue": "Jab-cross-hook combos, stay light on your feet.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Crab walk",
+    "Jump squat",
+    "Shadow boxing",
+    "Squat thrust",
+    "Sumo squat",
+    "Superman hold"
+  ]
+}

@@ -335,5 +335,21 @@
       "Sumo squat",
       "Superman hold"
     ]
+  },
+  {
+    "date": "2026-12-10T00:21",
+    "name": "The Caffeinated Lobster Experiment",
+    "focus": "upper",
+    "minutes": 25,
+    "format": "AMRAP",
+    "exercises": [
+      "Arm circle burnout",
+      "Bent-knee chair dip",
+      "Chair dip",
+      "Knee push-up",
+      "Reverse plank hold",
+      "Superman pull-down",
+      "Wide push-up"
+    ]
   }
 ]

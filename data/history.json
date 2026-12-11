@@ -351,5 +351,22 @@
       "Superman pull-down",
       "Wide push-up"
     ]
+  },
+  {
+    "date": "2026-12-11T02:52",
+    "name": "The Turbo Armadillo Rumble",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Tabata",
+    "exercises": [
+      "Bear crawl (forward & back)",
+      "Bear hold",
+      "Butt kicks",
+      "Dead bug",
+      "Flutter kicks",
+      "Heel taps",
+      "Hollow hold",
+      "No-jump burpee"
+    ]
   }
 ]

@@ -1,0 +1,165 @@
+{
+  "name": "The Turbo Armadillo Rumble",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Tabata",
+  "format_rules": "TABATA — 20 seconds all-out, 10 seconds rest, 8 rounds = 4 minutes. Alternate the two moves in each block. 4 block(s), 1 min rest between. Use any free interval timer app (search 'tabata timer').",
+  "twist": "NO TWIST TODAY. Just vibes.",
+  "warmup": [
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Tabata 1 — 4 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Bear crawl (forward & back)",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "Knees hover an inch off the floor, crawl a few steps each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Flutter kicks",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "Legs straight and low, small fast kicks.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Tabata 2 — 4 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Butt kicks",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "Jog in place, heels to glutes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Dead bug",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "On your back, lower opposite arm and leg, low back pressed down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Tabata 3 — 4 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "No-jump burpee",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "Step back to plank, step in, stand and reach. Quiet version.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Heel taps",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "Lying, shoulders lifted, reach side to side to tap your heels.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Tabata 4 — 4 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Bear hold",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "On all fours, hover knees 1 inch off the floor. Don't move.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hollow hold",
+      "do": "20 s on / 10 s off ×4",
+      "cue": "On your back, arms and legs hovering, low back glued to floor.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear crawl (forward & back)",
+    "Bear hold",
+    "Butt kicks",
+    "Dead bug",
+    "Flutter kicks",
+    "Heel taps",
+    "Hollow hold",
+    "No-jump burpee"
+  ]
+}

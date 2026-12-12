@@ -1,0 +1,120 @@
+{
+  "name": "The Midnight Rabbit Ritual",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Chipper",
+  "format_rules": "CHIPPER — one big list, done ONCE from top to bottom. 'Chip away' at each number (break it into mini-sets however you like), then move on. Cap 20 min.",
+  "twist": "MIRROR DAY: if a move is per side, start with your weaker side.",
+  "warmup": [
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Fast feet",
+      "do": "45 sec",
+      "cue": "Quick tiny steps on the balls of your feet.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Side plank hip dips",
+      "do": "25 / side",
+      "cue": "From side plank, dip hip toward floor and lift back up.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Butt kicks",
+      "do": "75 sec",
+      "cue": "Jog in place, heels to glutes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Good morning",
+      "do": "30 reps",
+      "cue": "Hands behind head, hinge at hips with flat back, stand tall.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Jump squat",
+      "do": "25 reps",
+      "cue": "Squat then explode up. Land soft.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Butt kicks",
+    "Fast feet",
+    "Good morning",
+    "Jump squat",
+    "Side plank hip dips"
+  ]
+}

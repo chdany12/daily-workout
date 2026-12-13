@@ -1,0 +1,97 @@
+{
+  "name": "The Turbo Velociraptor Experiment",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "EMOM",
+  "format_rules": "EMOM — Every Minute On the Minute, 20 min. Start a timer. At the start of each minute do the next move, then rest until the minute is up. Cycle through the 3 moves 6 times. Can't finish in the minute? Drop the reps a bit.",
+  "twist": "NO TWIST TODAY. Just vibes.",
+  "warmup": [
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Speed skaters (step)",
+      "do": "30 sec  (min 1, 4, 7…)",
+      "cue": "Big side steps, swing arms like a speed skater.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Plank",
+      "do": "30 sec  (min 2, 5, 8…)",
+      "cue": "Forearms down, body straight, squeeze glutes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Lateral lunge",
+      "do": "6 / side  (min 3, 6, 9…)",
+      "cue": "Big step to the side, sit into that hip, other leg straight.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Lying spinal twist",
+      "do": "30 sec / side",
+      "cue": "On your back, drop both knees to one side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Lateral lunge",
+    "Plank",
+    "Speed skaters (step)"
+  ]
+}

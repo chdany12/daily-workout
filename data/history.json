@@ -382,5 +382,17 @@
       "Jump squat",
       "Side plank hip dips"
     ]
+  },
+  {
+    "date": "2026-12-13T01:32",
+    "name": "The Turbo Velociraptor Experiment",
+    "focus": "full",
+    "minutes": 25,
+    "format": "EMOM",
+    "exercises": [
+      "Lateral lunge",
+      "Plank",
+      "Speed skaters (step)"
+    ]
   }
 ]

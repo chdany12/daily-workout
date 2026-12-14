@@ -394,5 +394,16 @@
       "Plank",
       "Speed skaters (step)"
     ]
+  },
+  {
+    "date": "2026-12-14T01:19",
+    "name": "The Spicy Octopus Experiment",
+    "focus": "upper",
+    "minutes": 25,
+    "format": "Ladder",
+    "exercises": [
+      "Push-up",
+      "Wide push-up"
+    ]
   }
 ]

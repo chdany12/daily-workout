@@ -1,0 +1,96 @@
+{
+  "name": "The Spicy Octopus Experiment",
+  "focus": "upper",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Ladder",
+  "format_rules": "LADDER UP — 20-min timer. Round 1: 1 rep of each move. Round 2: 2 reps of each. Keep adding 1 rep per round until time runs out. Write down the highest rung you hit.",
+  "twist": "CLOCK DIGIT: look at the clock. The last digit of the minute = bonus reps added to your FIRST move every round.",
+  "warmup": [
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Wide push-up",
+      "do": "1 → 2 → 3 → … reps",
+      "cue": "Hands wider than shoulders, elbows out at ~45°.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Push-up",
+      "do": "1 → 2 → 3 → … reps",
+      "cue": "Body in a straight line, chest to just above the floor.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Highest rung",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Push-up",
+    "Wide push-up"
+  ]
+}

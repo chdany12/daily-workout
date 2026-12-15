@@ -405,5 +405,20 @@
       "Push-up",
       "Wide push-up"
     ]
+  },
+  {
+    "date": "2026-12-15T07:01",
+    "name": "The Silent Velociraptor Ritual",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Supersets",
+    "exercises": [
+      "Arm circle burnout",
+      "Crab walk",
+      "High knees",
+      "Incline push-up (hands on couch)",
+      "Squat to overhead reach",
+      "Tempo squat (5 s down)"
+    ]
   }
 ]

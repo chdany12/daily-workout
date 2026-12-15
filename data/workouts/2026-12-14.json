@@ -1,0 +1,142 @@
+{
+  "name": "The Silent Velociraptor Ritual",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Supersets",
+  "format_rules": "SUPERSETS — do the two moves in a pair back-to-back with no rest, then rest 45 s. Repeat 3 rounds, then move to the next pair.",
+  "twist": "NO TWIST TODAY. Just vibes.",
+  "warmup": [
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Superset A — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Crab walk",
+      "do": "A1: 30 sec",
+      "cue": "Hands behind, hips up, walk forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Squat to overhead reach",
+      "do": "A2: 12 reps",
+      "cue": "Squat down, stand up fast and reach for the ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Superset B — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Incline push-up (hands on couch)",
+      "do": "B1: 12 reps",
+      "cue": "Hands on couch/chair edge, body straight, lower chest to the edge.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "High knees",
+      "do": "B2: 30 sec",
+      "cue": "Run in place, knees to hip height.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Superset C — 3 rounds",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Tempo squat (5 s down)",
+      "do": "C1: 6 reps",
+      "cue": "Take a full 5 seconds to lower. Stand up normal speed.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circle burnout",
+      "do": "C2: 40 sec",
+      "cue": "Arms straight out, small fast circles. Switch direction halfway.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Arm circle burnout",
+    "Crab walk",
+    "High knees",
+    "Incline push-up (hands on couch)",
+    "Squat to overhead reach",
+    "Tempo squat (5 s down)"
+  ]
+}

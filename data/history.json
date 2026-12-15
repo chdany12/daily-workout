@@ -420,5 +420,20 @@
       "Squat to overhead reach",
       "Tempo squat (5 s down)"
     ]
+  },
+  {
+    "date": "2026-12-15T08:32",
+    "name": "The Spicy Gorilla Experiment",
+    "focus": "upper",
+    "minutes": 25,
+    "format": "Chipper",
+    "exercises": [
+      "Bear crawl (forward & back)",
+      "Chair dip",
+      "Crab walk",
+      "Jumping jacks",
+      "Knee push-up",
+      "Reverse snow angels"
+    ]
   }
 ]

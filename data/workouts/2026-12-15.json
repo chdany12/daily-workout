@@ -1,0 +1,128 @@
+{
+  "name": "The Spicy Gorilla Experiment",
+  "focus": "upper",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Chipper",
+  "format_rules": "CHIPPER — one big list, done ONCE from top to bottom. 'Chip away' at each number (break it into mini-sets however you like), then move on. Cap 20 min.",
+  "twist": "FINISHER: 60-second plank at the end. Every time you drop, 5 squats, then back in.",
+  "warmup": [
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Crab walk",
+      "do": "75 sec",
+      "cue": "Hands behind, hips up, walk forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bear crawl (forward & back)",
+      "do": "75 sec",
+      "cue": "Knees hover an inch off the floor, crawl a few steps each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Reverse snow angels",
+      "do": "25 reps",
+      "cue": "Face down, arms hover, sweep from hips to overhead and back.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Jumping jacks",
+      "do": "105 sec",
+      "cue": "Classic. Stay light on your toes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Knee push-up",
+      "do": "30 reps",
+      "cue": "Knees down, hips in line with shoulders. Chest to floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Chair dip",
+      "do": "25 reps",
+      "cue": "Hands on chair edge behind you, legs straight, elbows bend to 90°.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear crawl (forward & back)",
+    "Chair dip",
+    "Crab walk",
+    "Jumping jacks",
+    "Knee push-up",
+    "Reverse snow angels"
+  ]
+}

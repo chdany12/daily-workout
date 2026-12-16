@@ -435,5 +435,18 @@
       "Knee push-up",
       "Reverse snow angels"
     ]
+  },
+  {
+    "date": "2026-12-16T19:37",
+    "name": "The Grumpy Goat Ritual",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Deck of Cards",
+    "exercises": [
+      "Curtsy lunge",
+      "Plank shoulder taps",
+      "Reverse lunge",
+      "Single-leg calf raise"
+    ]
   }
 ]

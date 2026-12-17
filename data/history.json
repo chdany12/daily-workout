@@ -448,5 +448,23 @@
       "Reverse lunge",
       "Single-leg calf raise"
     ]
+  },
+  {
+    "date": "2026-12-17T16:01",
+    "name": "The Velvet Raccoon Protocol",
+    "focus": "full",
+    "minutes": 25,
+    "format": "AMRAP",
+    "exercises": [
+      "Bear hold",
+      "Bent-knee chair dip",
+      "Fire hydrants",
+      "Marching high knees",
+      "Plank jacks",
+      "Plank to down-dog",
+      "Reverse plank hold",
+      "Split squat",
+      "Squat thrust"
+    ]
   }
 ]

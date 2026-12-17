@@ -1,0 +1,173 @@
+{
+  "name": "The Velvet Raccoon Protocol",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "AMRAP",
+  "format_rules": "AMRAP — As Many Rounds As Possible. Set a 9-min timer and loop through the list nonstop, resting only when you need to. Count your rounds. Rest 1 min between AMRAPs.",
+  "twist": "MIRROR DAY: if a move is per side, start with your weaker side.",
+  "warmup": [
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "AMRAP 1 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Split squat",
+      "do": "8 / side",
+      "cue": "Staggered stance, drop the back knee straight down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Reverse plank hold",
+      "do": "20 sec",
+      "cue": "Sit, hands behind, lift hips so body is a straight ramp.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Plank jacks",
+      "do": "24 sec",
+      "cue": "In plank, jump feet wide and back together.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Marching high knees",
+      "do": "32 sec",
+      "cue": "Fast march, knees high, pump the arms. Quiet.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Fire hydrants",
+      "do": "10 / side",
+      "cue": "On all fours, lift bent knee out to the side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "AMRAP 2 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Plank to down-dog",
+      "do": "8 reps",
+      "cue": "From high plank push hips up and back, then return.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Squat thrust",
+      "do": "8 reps",
+      "cue": "Hands down, step or hop feet back to plank and back in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bear hold",
+      "do": "24 sec",
+      "cue": "On all fours, hover knees 1 inch off the floor. Don't move.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bent-knee chair dip",
+      "do": "8 reps",
+      "cue": "Same as chair dip with feet close and knees bent. Easier.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear hold",
+    "Bent-knee chair dip",
+    "Fire hydrants",
+    "Marching high knees",
+    "Plank jacks",
+    "Plank to down-dog",
+    "Reverse plank hold",
+    "Split squat",
+    "Squat thrust"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "The Ninja Goat Showdown",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Ladder",
+  "format_rules": "LADDER DOWN — Do the top number of every move, then 1 less of each, all the way down to 1. For time, cap 20 min. Write your finish time.",
+  "twist": "TEMPO MODE: take 3 full seconds to lower on every rep.",
+  "warmup": [
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Donkey kicks",
+      "do": "10 → 9 → … → 1 / side",
+      "cue": "On all fours, kick one heel toward the ceiling, knee bent.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Inchworm",
+      "do": "6 → 5 → … → 1",
+      "cue": "Fold down, walk hands out to plank, walk back, stand.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Chair sit-to-stand",
+      "do": "10 → 9 → … → 1",
+      "cue": "Tap the chair with your butt, stand up without using hands.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Chair sit-to-stand",
+    "Donkey kicks",
+    "Inchworm"
+  ]
+}

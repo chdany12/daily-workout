@@ -466,5 +466,17 @@
       "Split squat",
       "Squat thrust"
     ]
+  },
+  {
+    "date": "2026-12-18T15:56",
+    "name": "The Ninja Goat Showdown",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Ladder",
+    "exercises": [
+      "Chair sit-to-stand",
+      "Donkey kicks",
+      "Inchworm"
+    ]
   }
 ]

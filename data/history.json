@@ -478,5 +478,17 @@
       "Donkey kicks",
       "Inchworm"
     ]
+  },
+  {
+    "date": "2026-12-19T15:09",
+    "name": "The Electric Octopus Protocol",
+    "focus": "upper",
+    "minutes": 25,
+    "format": "Death By",
+    "exercises": [
+      "Dead bug",
+      "No-jump burpee",
+      "Wide push-up"
+    ]
   }
 ]

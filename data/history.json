@@ -490,5 +490,18 @@
       "No-jump burpee",
       "Wide push-up"
     ]
+  },
+  {
+    "date": "2026-12-20T15:26",
+    "name": "The Chaotic Yeti Showdown",
+    "focus": "full",
+    "minutes": 25,
+    "format": "EMOM",
+    "exercises": [
+      "Bent-knee chair dip",
+      "High knees",
+      "Jump squat",
+      "Superman hold"
+    ]
   }
 ]

@@ -1,0 +1,105 @@
+{
+  "name": "The Chaotic Yeti Showdown",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "EMOM",
+  "format_rules": "EMOM — Every Minute On the Minute, 20 min. Start a timer. At the start of each minute do the next move, then rest until the minute is up. Cycle through the 4 moves 5 times. Can't finish in the minute? Drop the reps a bit.",
+  "twist": "TEMPO MODE: take 3 full seconds to lower on every rep.",
+  "warmup": [
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Jump squat",
+      "do": "8 reps  (min 1, 5, 9…)",
+      "cue": "Squat then explode up. Land soft.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bent-knee chair dip",
+      "do": "8 reps  (min 2, 6, 10…)",
+      "cue": "Same as chair dip with feet close and knees bent. Easier.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "High knees",
+      "do": "30 sec  (min 3, 7, 11…)",
+      "cue": "Run in place, knees to hip height.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Superman hold",
+      "do": "20 sec  (min 4, 8, 12…)",
+      "cue": "Face down, lift arms and legs off the floor and hold.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bent-knee chair dip",
+    "High knees",
+    "Jump squat",
+    "Superman hold"
+  ]
+}

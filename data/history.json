@@ -516,5 +516,23 @@
       "Shadow boxing",
       "Superman pull-down"
     ]
+  },
+  {
+    "date": "2026-12-22T17:12",
+    "name": "The Turbo Goat Experiment",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "AMRAP",
+    "exercises": [
+      "Chair sit-to-stand",
+      "Chair step-up",
+      "Curtsy lunge",
+      "Glute bridge",
+      "Lateral lunge",
+      "Lunge with twist",
+      "Seated knee tucks (chair edge)",
+      "Squat pulses",
+      "Wall sit"
+    ]
   }
 ]

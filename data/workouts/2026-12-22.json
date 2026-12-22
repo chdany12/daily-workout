@@ -1,0 +1,173 @@
+{
+  "name": "The Turbo Goat Experiment",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "AMRAP",
+  "format_rules": "AMRAP — As Many Rounds As Possible. Set a 9-min timer and loop through the list nonstop, resting only when you need to. Count your rounds. Rest 1 min between AMRAPs.",
+  "twist": "CLOCK DIGIT: look at the clock. The last digit of the minute = bonus reps added to your FIRST move every round.",
+  "warmup": [
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "AMRAP 1 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Lateral lunge",
+      "do": "6 / side",
+      "cue": "Big step to the side, sit into that hip, other leg straight.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Glute bridge",
+      "do": "12 reps",
+      "cue": "On your back, feet flat, squeeze glutes and lift hips.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall sit",
+      "do": "32 sec",
+      "cue": "Back flat on wall, thighs parallel to floor.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Chair step-up",
+      "do": "8 / side",
+      "cue": "Sturdy chair only. Drive through the top foot, control the way down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Curtsy lunge",
+      "do": "8 / side",
+      "cue": "Step one leg diagonally behind the other, like a curtsy.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "AMRAP 2 — 9 min",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Lunge with twist",
+      "do": "6 / side",
+      "cue": "Reverse lunge, rotate torso over the front leg.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Chair sit-to-stand",
+      "do": "10 reps",
+      "cue": "Tap the chair with your butt, stand up without using hands.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Seated knee tucks (chair edge)",
+      "do": "10 reps",
+      "cue": "Sit on edge, lean back, pull knees in and extend out.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Squat pulses",
+      "do": "24 sec",
+      "cue": "Stay low in a squat, pulse up and down a few inches.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Rounds completed",
+      "do": "____",
+      "cue": "Write your score. Bragging rights.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Chair sit-to-stand",
+    "Chair step-up",
+    "Curtsy lunge",
+    "Glute bridge",
+    "Lateral lunge",
+    "Lunge with twist",
+    "Seated knee tucks (chair edge)",
+    "Squat pulses",
+    "Wall sit"
+  ]
+}

@@ -534,5 +534,22 @@
       "Squat pulses",
       "Wall sit"
     ]
+  },
+  {
+    "date": "2026-12-23T16:51",
+    "name": "The Rogue Plank Goblin Quest",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Tabata",
+    "exercises": [
+      "Bicycle crunch",
+      "Flutter kicks",
+      "Marching high knees",
+      "Plank jacks",
+      "Side plank",
+      "Side plank hip dips",
+      "Sit-up",
+      "Squat to overhead reach"
+    ]
   }
 ]

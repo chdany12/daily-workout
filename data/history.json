@@ -551,5 +551,16 @@
       "Sit-up",
       "Squat to overhead reach"
     ]
+  },
+  {
+    "date": "2026-12-24T16:50",
+    "name": "The Turbo Ostrich Rumble",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Ladder",
+    "exercises": [
+      "Plank up-downs",
+      "Tempo squat (5 s down)"
+    ]
   }
 ]

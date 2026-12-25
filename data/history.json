@@ -562,5 +562,20 @@
       "Plank up-downs",
       "Tempo squat (5 s down)"
     ]
+  },
+  {
+    "date": "2026-12-25T16:49",
+    "name": "The Spicy Yeti Rumble",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Circuit",
+    "exercises": [
+      "Bear crawl (forward & back)",
+      "Bodyweight squat",
+      "Donkey kicks",
+      "Heel taps",
+      "Reverse snow angels",
+      "Squat thrust"
+    ]
   }
 ]

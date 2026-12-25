@@ -1,0 +1,121 @@
+{
+  "name": "The Spicy Yeti Rumble",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Circuit",
+  "format_rules": "CIRCUIT — 6 stations. Work 40 s, rest 20 s, move to the next. Do 3 rounds total. Every station is 1 minute, so a timer app on repeat makes this easy.",
+  "twist": "LEVEL UP: pick ONE move on this sheet and do the harder version of it today.",
+  "warmup": [
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Reverse snow angels",
+      "do": "40 s work / 20 s rest",
+      "cue": "Face down, arms hover, sweep from hips to overhead and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Squat thrust",
+      "do": "40 s work / 20 s rest",
+      "cue": "Hands down, step or hop feet back to plank and back in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Heel taps",
+      "do": "40 s work / 20 s rest",
+      "cue": "Lying, shoulders lifted, reach side to side to tap your heels.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Donkey kicks",
+      "do": "40 s work / 20 s rest",
+      "cue": "On all fours, kick one heel toward the ceiling, knee bent.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bear crawl (forward & back)",
+      "do": "40 s work / 20 s rest",
+      "cue": "Knees hover an inch off the floor, crawl a few steps each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight squat",
+      "do": "40 s work / 20 s rest",
+      "cue": "Feet shoulder-width, sit back and down, chest up.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bear crawl (forward & back)",
+    "Bodyweight squat",
+    "Donkey kicks",
+    "Heel taps",
+    "Reverse snow angels",
+    "Squat thrust"
+  ]
+}

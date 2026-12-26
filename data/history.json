@@ -577,5 +577,17 @@
       "Reverse snow angels",
       "Squat thrust"
     ]
+  },
+  {
+    "date": "2026-12-26T15:52",
+    "name": "The Grumpy Frog Gauntlet",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Death By",
+    "exercises": [
+      "High knees",
+      "Single-leg RDL",
+      "Sumo squat"
+    ]
   }
 ]

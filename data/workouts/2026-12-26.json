@@ -1,0 +1,111 @@
+{
+  "name": "The Grumpy Frog Gauntlet",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Death By",
+  "format_rules": "DEATH BY… — Minute 1: 1 rep. Minute 2: 2 reps. Minute 3: 3 reps… Alternate the two moves each minute. Rest whatever's left of each minute. When you can't finish inside the minute, you're out — write down the minute. Cap 14 min. Then do the finisher.",
+  "twist": "LEVEL UP: pick ONE move on this sheet and do the harder version of it today.",
+  "warmup": [
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Sumo squat",
+      "do": "minute # = reps",
+      "cue": "Wide stance, toes out, knees track over toes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Single-leg RDL",
+      "do": "minute # = reps / side",
+      "cue": "Hinge on one leg, other leg reaches back, flat back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Minute you reached",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Then finisher",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "High knees",
+      "do": "30 sec ×3 sets",
+      "cue": "Run in place, knees to hip height.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "High knees",
+    "Single-leg RDL",
+    "Sumo squat"
+  ]
+}

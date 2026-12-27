@@ -589,5 +589,18 @@
       "Single-leg RDL",
       "Sumo squat"
     ]
+  },
+  {
+    "date": "2026-12-27T16:36",
+    "name": "The Sneaky Kraken Heist",
+    "focus": "upper",
+    "minutes": 25,
+    "format": "Deck of Cards",
+    "exercises": [
+      "Pike push-up",
+      "Plank to down-dog",
+      "Prone Y-T-W raises",
+      "Reverse crunch"
+    ]
   }
 ]

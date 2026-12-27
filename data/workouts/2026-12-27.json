@@ -1,0 +1,357 @@
+{
+  "name": "The Sneaky Kraken Heist",
+  "focus": "upper",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Deck of Cards",
+  "format_rules": "DECK OF CARDS — each suit is a move; flip the next card and do that many reps (J/Q/K = 10, A = 11, already scaled to your level). No deck needed — the shuffle is below. Go top to bottom, cap 20 min. Got a real deck? Use it instead.",
+  "twist": "FREEZE FRAME: on the last rep of every set, hold the hardest position for 3 seconds.",
+  "warmup": [
+    {
+      "move": "Shoulder rolls",
+      "do": "30 sec",
+      "cue": "Roll shoulders up, back and down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "March in place",
+      "do": "45 sec",
+      "cue": "Easy march, swing your arms.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "The suits",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "♠ Spades = Plank to down-dog",
+      "do": "card value",
+      "cue": "From high plank push hips up and back, then return.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "♥ Hearts = Reverse crunch",
+      "do": "card value",
+      "cue": "Curl knees toward chest and lift hips off the floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "♦ Diamonds = Prone Y-T-W raises",
+      "do": "card value",
+      "cue": "Lying face down, lift arms into a Y, then T, then W. Squeeze shoulder blades.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "♣ Clubs = Pike push-up",
+      "do": "card value",
+      "cue": "Hips high like an upside-down V, lower your head toward the floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "The draw (pre-shuffled for you)",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Card 1:  10♦",
+      "do": "8 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 2:  9♦",
+      "do": "7 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 3:  A♥",
+      "do": "13 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 4:  7♠",
+      "do": "7 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 5:  J♣",
+      "do": "8 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 6:  4♦",
+      "do": "3 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 7:  6♠",
+      "do": "6 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 8:  A♣",
+      "do": "9 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 9:  3♦",
+      "do": "2 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 10:  K♠",
+      "do": "10 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 11:  4♠",
+      "do": "4 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 12:  2♣",
+      "do": "2 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 13:  8♥",
+      "do": "10 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 14:  8♣",
+      "do": "6 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 15:  7♥",
+      "do": "8 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 16:  9♠",
+      "do": "9 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 17:  2♠",
+      "do": "2 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 18:  5♠",
+      "do": "5 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 19:  3♣",
+      "do": "2 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 20:  K♣",
+      "do": "8 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 21:  8♠",
+      "do": "8 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 22:  5♥",
+      "do": "6 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 23:  7♣",
+      "do": "6 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 24:  Q♦",
+      "do": "8 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 25:  2♦",
+      "do": "2 prone y-t-w raises",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 26:  3♠",
+      "do": "3 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 27:  4♣",
+      "do": "3 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 28:  Q♣",
+      "do": "8 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 29:  Q♠",
+      "do": "10 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 30:  9♥",
+      "do": "11 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 31:  5♣",
+      "do": "4 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 32:  10♣",
+      "do": "8 pike push-up",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 33:  2♥",
+      "do": "2 reverse crunch",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Card 34:  10♠",
+      "do": "10 plank to down-dog",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Cross-body shoulder stretch",
+      "do": "20 sec / side",
+      "cue": "Pull arm across chest.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Pike push-up",
+    "Plank to down-dog",
+    "Prone Y-T-W raises",
+    "Reverse crunch"
+  ]
+}

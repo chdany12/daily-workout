@@ -1,0 +1,97 @@
+{
+  "name": "The Grumpy Turtle Gauntlet",
+  "focus": "core",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Pyramid",
+  "format_rules": "PYRAMID — 7 rounds. Each round, do every move for that round's number (climb up, then back down). Rest ~30 s between rounds. Cap 20 min — stop wherever you are.",
+  "twist": "NO TWIST TODAY. Just vibes.",
+  "warmup": [
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Down-dog pedal",
+      "do": "30 sec",
+      "cue": "In down-dog, alternate bending knees.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Bird dog",
+      "do": "2-4-6-8-6-4-2 / side",
+      "cue": "On all fours, reach opposite arm and leg, hold 1 s.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Russian twist",
+      "do": "5-10-15-20-15-10-5",
+      "cue": "Lean back, feet up if you can, rotate side to side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Plank up-downs",
+      "do": "2-4-6-8-6-4-2",
+      "cue": "Forearm plank to high plank and back, one arm at a time.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Lying spinal twist",
+      "do": "30 sec / side",
+      "cue": "On your back, drop both knees to one side.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bird dog",
+    "Plank up-downs",
+    "Russian twist"
+  ]
+}

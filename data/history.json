@@ -602,5 +602,17 @@
       "Prone Y-T-W raises",
       "Reverse crunch"
     ]
+  },
+  {
+    "date": "2026-12-28T20:18",
+    "name": "The Grumpy Turtle Gauntlet",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Pyramid",
+    "exercises": [
+      "Bird dog",
+      "Plank up-downs",
+      "Russian twist"
+    ]
   }
 ]

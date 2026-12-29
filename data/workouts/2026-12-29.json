@@ -1,0 +1,97 @@
+{
+  "name": "The Legendary Frog Quest",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "EMOM",
+  "format_rules": "EMOM — Every Minute On the Minute, 20 min. Start a timer. At the start of each minute do the next move, then rest until the minute is up. Cycle through the 3 moves 6 times. Can't finish in the minute? Drop the reps a bit.",
+  "twist": "LEVEL UP: pick ONE move on this sheet and do the harder version of it today.",
+  "warmup": [
+    {
+      "move": "Leg swings",
+      "do": "10 / side",
+      "cue": "Hold the wall, swing each leg forward and back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wrist rolls",
+      "do": "20 sec",
+      "cue": "Interlace fingers, roll wrists in circles.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Squat pulses",
+      "do": "30 sec  (min 1, 4, 7…)",
+      "cue": "Stay low in a squat, pulse up and down a few inches.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall sit",
+      "do": "40 sec  (min 2, 5, 8…)",
+      "cue": "Back flat on wall, thighs parallel to floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight squat",
+      "do": "12 reps  (min 3, 6, 9…)",
+      "cue": "Feet shoulder-width, sit back and down, chest up.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing hamstring stretch",
+      "do": "30 sec",
+      "cue": "Fold forward, soft knees, let your head hang.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bodyweight squat",
+    "Squat pulses",
+    "Wall sit"
+  ]
+}

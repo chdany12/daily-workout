@@ -614,5 +614,17 @@
       "Plank up-downs",
       "Russian twist"
     ]
+  },
+  {
+    "date": "2026-12-29T17:30",
+    "name": "The Legendary Frog Quest",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "EMOM",
+    "exercises": [
+      "Bodyweight squat",
+      "Squat pulses",
+      "Wall sit"
+    ]
   }
 ]

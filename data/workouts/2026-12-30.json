@@ -1,0 +1,128 @@
+{
+  "name": "The Ninja Mongoose Heist",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Chipper",
+  "format_rules": "CHIPPER — one big list, done ONCE from top to bottom. 'Chip away' at each number (break it into mini-sets however you like), then move on. Cap 20 min.",
+  "twist": "MIRROR DAY: if a move is per side, start with your weaker side.",
+  "warmup": [
+    {
+      "move": "Wrist rolls",
+      "do": "20 sec",
+      "cue": "Interlace fingers, roll wrists in circles.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cat-cow",
+      "do": "8 reps",
+      "cue": "On all fours, round then arch your back slowly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Arm circles",
+      "do": "30 sec",
+      "cue": "Big circles forward, then back.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Knee push-up",
+      "do": "25 reps",
+      "cue": "Knees down, hips in line with shoulders. Chest to floor.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Butt kicks",
+      "do": "60 sec",
+      "cue": "Jog in place, heels to glutes.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Side plank hip dips",
+      "do": "20 / side",
+      "cue": "From side plank, dip hip toward floor and lift back up.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Reverse lunge",
+      "do": "20 / side",
+      "cue": "Step back, both knees bend to 90°, push through front heel.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Incline push-up (hands on couch)",
+      "do": "25 reps",
+      "cue": "Hands on couch/chair edge, body straight, lower chest to the edge.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Sit-up",
+      "do": "30 reps",
+      "cue": "Feet flat (tuck them under the couch if needed).",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Finish time",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Deep belly breathing",
+      "do": "60 sec",
+      "cue": "Lie down, 4 s in, 6 s out. You did it.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Butt kicks",
+    "Incline push-up (hands on couch)",
+    "Knee push-up",
+    "Reverse lunge",
+    "Side plank hip dips",
+    "Sit-up"
+  ]
+}

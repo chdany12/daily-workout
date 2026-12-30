@@ -626,5 +626,20 @@
       "Squat pulses",
       "Wall sit"
     ]
+  },
+  {
+    "date": "2026-12-30T17:16",
+    "name": "The Ninja Mongoose Heist",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Chipper",
+    "exercises": [
+      "Butt kicks",
+      "Incline push-up (hands on couch)",
+      "Knee push-up",
+      "Reverse lunge",
+      "Side plank hip dips",
+      "Sit-up"
+    ]
   }
 ]

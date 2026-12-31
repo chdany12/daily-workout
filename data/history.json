@@ -641,5 +641,22 @@
       "Side plank hip dips",
       "Sit-up"
     ]
+  },
+  {
+    "date": "2026-12-31T17:29",
+    "name": "The Sneaky Armadillo Quest",
+    "focus": "core",
+    "minutes": 25,
+    "format": "Tabata",
+    "exercises": [
+      "Flutter kicks",
+      "Heel taps",
+      "Lying leg raise",
+      "Marching high knees",
+      "Mountain climbers",
+      "No-jump burpee",
+      "Seated knee tucks (chair edge)",
+      "Shadow boxing"
+    ]
   }
 ]

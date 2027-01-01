@@ -658,5 +658,19 @@
       "Seated knee tucks (chair edge)",
       "Shadow boxing"
     ]
+  },
+  {
+    "date": "2027-01-01T17:41",
+    "name": "The Ninja Velociraptor Showdown",
+    "focus": "full",
+    "minutes": 25,
+    "format": "Circuit",
+    "exercises": [
+      "Bent-knee chair dip",
+      "Glute bridge",
+      "Reverse plank hold",
+      "Single-leg calf raise",
+      "Speed skaters (step)"
+    ]
   }
 ]

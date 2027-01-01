@@ -1,0 +1,113 @@
+{
+  "name": "The Ninja Velociraptor Showdown",
+  "focus": "full",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Circuit",
+  "format_rules": "CIRCUIT — 5 stations. Work 40 s, rest 20 s, move to the next. Do 4 rounds total. Every station is 1 minute, so a timer app on repeat makes this easy.",
+  "twist": "COMMENTATOR MODE: narrate yourself out loud like a sports announcer. Seriously.",
+  "warmup": [
+    {
+      "move": "Wrist rolls",
+      "do": "20 sec",
+      "cue": "Interlace fingers, roll wrists in circles.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bodyweight good morning",
+      "do": "10 reps",
+      "cue": "Gentle hinge to wake up the hamstrings.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Hip circles",
+      "do": "30 sec",
+      "cue": "Hands on hips, draw big circles each way.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Glute bridge",
+      "do": "40 s work / 20 s rest",
+      "cue": "On your back, feet flat, squeeze glutes and lift hips.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Reverse plank hold",
+      "do": "40 s work / 20 s rest",
+      "cue": "Sit, hands behind, lift hips so body is a straight ramp.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Bent-knee chair dip",
+      "do": "40 s work / 20 s rest",
+      "cue": "Same as chair dip with feet close and knees bent. Easier.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Speed skaters (step)",
+      "do": "40 s work / 20 s rest",
+      "cue": "Big side steps, swing arms like a speed skater.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Single-leg calf raise",
+      "do": "40 s work / 20 s rest",
+      "cue": "One foot, full range, slow down.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Wall chest stretch",
+      "do": "30 sec / side",
+      "cue": "Forearm on wall, turn your body away.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Overhead triceps stretch",
+      "do": "20 sec / side",
+      "cue": "Elbow up, hand down your back, gently press elbow.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Child's pose",
+      "do": "45 sec",
+      "cue": "Knees wide, sit back, arms long.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Bent-knee chair dip",
+    "Glute bridge",
+    "Reverse plank hold",
+    "Single-leg calf raise",
+    "Speed skaters (step)"
+  ]
+}

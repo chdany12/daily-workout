@@ -672,5 +672,17 @@
       "Single-leg calf raise",
       "Speed skaters (step)"
     ]
+  },
+  {
+    "date": "2027-01-02T16:33",
+    "name": "The Spicy Kangaroo Quest",
+    "focus": "lower",
+    "minutes": 25,
+    "format": "Death By",
+    "exercises": [
+      "Calf raises",
+      "Frog pumps",
+      "Side-lying leg raise"
+    ]
   }
 ]

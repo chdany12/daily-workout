@@ -1,0 +1,111 @@
+{
+  "name": "The Spicy Kangaroo Quest",
+  "focus": "lower",
+  "minutes": 25,
+  "level": 2,
+  "format_name": "Death By",
+  "format_rules": "DEATH BY… — Minute 1: 1 rep. Minute 2: 2 reps. Minute 3: 3 reps… Alternate the two moves each minute. Rest whatever's left of each minute. When you can't finish inside the minute, you're out — write down the minute. Cap 14 min. Then do the finisher.",
+  "twist": "FINISHER: 60-second plank at the end. Every time you drop, 5 squats, then back in.",
+  "warmup": [
+    {
+      "move": "Slow air squats",
+      "do": "8 reps",
+      "cue": "Half-speed squats, sit deep.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Torso twists",
+      "do": "30 sec",
+      "cue": "Feet planted, rotate side to side, let arms swing.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Wrist rolls",
+      "do": "20 sec",
+      "cue": "Interlace fingers, roll wrists in circles.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "World's greatest stretch",
+      "do": "4 / side",
+      "cue": "Lunge, elbow to instep, rotate arm to ceiling.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "main": [
+    {
+      "move": "Calf raises",
+      "do": "minute # = reps",
+      "cue": "Rise onto toes, pause, lower slowly. Hold a wall for balance.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Frog pumps",
+      "do": "minute # = reps",
+      "cue": "On your back, soles of feet together, knees out, pump hips up.",
+      "group": false,
+      "new": true
+    },
+    {
+      "move": "Minute you reached",
+      "do": "____",
+      "cue": "",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Then finisher",
+      "do": "",
+      "cue": "",
+      "group": true,
+      "new": false
+    },
+    {
+      "move": "Side-lying leg raise",
+      "do": "15 / side ×3 sets",
+      "cue": "Lie on your side, lift the top leg, toes forward.",
+      "group": false,
+      "new": true
+    }
+  ],
+  "cooldown": [
+    {
+      "move": "Kneeling hip flexor stretch",
+      "do": "30 sec / side",
+      "cue": "Half-kneel, tuck pelvis, lean forward slightly.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Cobra",
+      "do": "30 sec",
+      "cue": "Lying face down, press up gently, hips stay down.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Standing quad stretch",
+      "do": "20 sec / side",
+      "cue": "Hold the wall, pull heel to glute.",
+      "group": false,
+      "new": false
+    },
+    {
+      "move": "Figure-4 stretch",
+      "do": "30 sec / side",
+      "cue": "On your back, ankle on opposite knee, pull legs in.",
+      "group": false,
+      "new": false
+    }
+  ],
+  "exercises": [
+    "Calf raises",
+    "Frog pumps",
+    "Side-lying leg raise"
+  ]
+}
